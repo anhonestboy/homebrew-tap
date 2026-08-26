@@ -1,6 +1,6 @@
 cask "callt" do
-  version "1.3.1"
-  sha256 "8c2df1bef1e46c70cfbe9ef8a0d1a57afdc80a5529a6a1c8426286d98eb1d200"
+  version "1.3.2"
+  sha256 "1ceee9f1739993b3e44c8e9ecd9b72124b3d07c512319f46d3c9b121d3ad5d7f"
 
   url "https://github.com/anhonestboy/CallT/releases/download/v#{version}/CallT.dmg"
   name "CallT"
