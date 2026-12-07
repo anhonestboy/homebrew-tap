@@ -7,7 +7,7 @@ cask "recap" do
   desc "Live notes for calls: real-time transcription, screenshots and AI notes"
   homepage "https://github.com/anhonestboy/Recap"
 
-  depends_on macos: ">= :tahoe"
+  depends_on macos: :tahoe
 
   app "Recap.app"
 
