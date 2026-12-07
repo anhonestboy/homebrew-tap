@@ -6,12 +6,17 @@ class Railside < Formula
   license "MIT"
   head "https://github.com/anhonestboy/railside.git", branch: "main"
 
+  livecheck do
+    url :stable
+    strategy :github_latest
+  end
+
   bottle do
     root_url "https://github.com/anhonestboy/homebrew-tap/releases/download/railside-0.1.1"
     sha256 cellar: :any_skip_relocation, arm64_sequoia: "83db8f0fd522a82bb0446a093b84ee48d57d4ec007e047d9d4e8f4e0ac55fda9"
   end
 
-  # Xcode is only needed to build from source: bottles (macOS 15+) install without it.
+  # Xcode is only needed to build from source: bottles (macOS 15+, Apple Silicon) install without it.
   # The Command Line Tools for macOS 27 lack the SwiftUI macro plugin, so full Xcode is required.
   depends_on xcode: ["16.0", :build]
   depends_on macos: :sonoma
@@ -21,6 +26,8 @@ class Railside < Formula
     ENV["BUILD"] = "1"
     ENV["NO_ZIP"] = "1"
     ENV["SWIFTPM_FLAGS"] = "--disable-sandbox"
+    # Homebrew installs update with `brew upgrade`: build without the Sparkle updater.
+    ENV["RAILSIDE_NO_SPARKLE"] = "1"
     system "scripts/build-app.sh"
 
     prefix.install "dist/Railside.app"

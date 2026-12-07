@@ -15,7 +15,7 @@ brew install anhonestboy/tap/railside
 brew services start railside        # start now and at every login
 ```
 
-Builds from source (needs Xcode 16+).
+Prebuilt bottles for macOS 15+ on Apple Silicon; other Macs build from source (needs Xcode 16+).
 
 ## Recap
 
