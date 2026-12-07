@@ -1,8 +1,8 @@
 class Railside < Formula
   desc "Side notch for macOS: dev servers, ports, processes, temperatures and health"
   homepage "https://github.com/anhonestboy/railside"
-  url "https://github.com/anhonestboy/railside/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "f6b538a2363a09f8aa40db4a7a096addd5a32ebb5578fcb54578fe1389b3a980"
+  url "https://github.com/anhonestboy/railside/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "a6972370a28e4111f13b9a040e4d13723c6dee077f4a24dd9dcf329fa482acf6"
   license "MIT"
   head "https://github.com/anhonestboy/railside.git", branch: "main"
 
