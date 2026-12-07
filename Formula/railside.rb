@@ -1,19 +1,14 @@
 class Railside < Formula
   desc "Side notch for macOS: dev servers, ports, processes, temperatures and health"
   homepage "https://github.com/anhonestboy/railside"
-  url "https://github.com/anhonestboy/railside/archive/refs/tags/v0.1.2.tar.gz"
-  sha256 "0f47971c22798fb4d1eee6eb37ed0c4eea198f8d08d4f85680d3eeb35a1c2e4d"
+  url "https://github.com/anhonestboy/railside/archive/refs/tags/v0.1.3.tar.gz"
+  sha256 "a3cbd9d89249bf4cede1d88adcd8af07762c6a9b402799a8b711d3638b125535"
   license "MIT"
   head "https://github.com/anhonestboy/railside.git", branch: "main"
 
   livecheck do
     url :stable
     strategy :github_latest
-  end
-
-  bottle do
-    root_url "https://github.com/anhonestboy/homebrew-tap/releases/download/railside-0.1.2"
-    sha256 arm64_sequoia: "bc344695c274e5a8e263c053aafb25d16e034c0f7abaa41a9d8e3c34b49930c4"
   end
 
   # Xcode is only needed to build from source: bottles (macOS 15+, Apple Silicon) install without it.
