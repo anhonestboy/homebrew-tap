@@ -18,9 +18,10 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        # Bottles work on the macOS they were built on and newer:
-        # Sequoia bottles cover macOS 15, 26, 27… on Apple Silicon and Intel.
-        os: [ macos-15, macos-15-intel ]
+        # Bottles work on the macOS they were built on and newer: Sequoia bottles cover
+        # macOS 15, 26, 27… on Apple Silicon. Intel Macs build from source (GitHub's Intel
+        # runners queue and stall for 40+ minutes); the DMG is universal anyway.
+        os: [ macos-15 ]
     runs-on: ${{ matrix.os }}
     permissions:
       actions: read
