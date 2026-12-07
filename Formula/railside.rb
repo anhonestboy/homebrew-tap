@@ -11,6 +11,11 @@ class Railside < Formula
     strategy :github_latest
   end
 
+  bottle do
+    root_url "https://github.com/anhonestboy/homebrew-tap/releases/download/railside-0.1.2"
+    sha256 arm64_sequoia: "bc344695c274e5a8e263c053aafb25d16e034c0f7abaa41a9d8e3c34b49930c4"
+  end
+
   # Xcode is only needed to build from source: bottles (macOS 15+, Apple Silicon) install without it.
   # The Command Line Tools for macOS 27 lack the SwiftUI macro plugin, so full Xcode is required.
   depends_on xcode: ["16.0", :build]
