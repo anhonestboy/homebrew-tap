@@ -6,8 +6,8 @@ class Railside < Formula
   license "MIT"
   head "https://github.com/anhonestboy/railside.git", branch: "main"
 
-  # Only needed when building from source; bottle users don't need Xcode.
-  # (The Command Line Tools for macOS 27 lack the SwiftUI macro plugin, so full Xcode is required.)
+  # Xcode is only needed to build from source: bottles (macOS 15+) install without it.
+  # The Command Line Tools for macOS 27 lack the SwiftUI macro plugin, so full Xcode is required.
   depends_on xcode: ["16.0", :build]
   depends_on macos: :sonoma
 
